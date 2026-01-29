@@ -1,0 +1,14 @@
+[Şifre Denemesi],29-01-2026 12:49:04,Jan 29 12:00:01 server sshd[1234]: Failed password for invalid user admin from 192.168.1.100 port 22 ssh2
+[ Başarılı Giriş],29-01-2026 12:49:04,Jan 29 12:00:10 server sshd[1235]: Accepted password for user1 from 192.168.1.50 port 22 ssh2
+[Veritabanı Hatası],29-01-2026 12:49:04,Jan 29 12:00:20 server mysql[5678]: Database connection failed - timeout after 30s
+[Şifre Denemesi],29-01-2026 12:49:04,Jan 29 12:00:25 server sshd[1236]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.200
+[Kaynak Uyarısı],29-01-2026 12:49:04,Jan 29 12:00:30 server kernel: Out of memory: Kill process 9999 (nginx) score 500
+[Şifre Denemesi],29-01-2026 12:49:04,Jan 29 12:00:35 server sshd[1237]: Invalid user root from 10.10.10.10 port 45678
+[KRİTİK HATA],29-01-2026 12:49:04,Jan 29 12:00:45 server kernel: critical error in module xyz
+[Şifre Denemesi],29-01-2026 12:50:51,Jan 29 12:00:01 server sshd[1234]: Failed password for invalid user admin from 192.168.1.100 port 22 ssh2
+[ Başarılı Giriş],29-01-2026 12:50:51,Jan 29 12:00:10 server sshd[1235]: Accepted password for user1 from 192.168.1.50 port 22 ssh2
+[Veritabanı Hatası],29-01-2026 12:50:51,Jan 29 12:00:20 server mysql[5678]: Database connection failed - timeout after 30s
+[Şifre Denemesi],29-01-2026 12:50:51,Jan 29 12:00:25 server sshd[1236]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.200
+[Kaynak Uyarısı],29-01-2026 12:50:51,Jan 29 12:00:30 server kernel: Out of memory: Kill process 9999 (nginx) score 500
+[Şifre Denemesi],29-01-2026 12:50:51,Jan 29 12:00:35 server sshd[1237]: Invalid user root from 10.10.10.10 port 45678
+[KRİTİK HATA],29-01-2026 12:50:51,Jan 29 12:00:45 server kernel: critical error in module xyz

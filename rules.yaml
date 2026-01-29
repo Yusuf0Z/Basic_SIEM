@@ -1,0 +1,122 @@
+rules:
+  - name: "Incorrect Password Attempt"
+    keywords: 
+      - "wrong password"
+      - "failed password"
+      - "authentication failure"
+      - "invalid user"
+      - "invalid credentials"
+      - "password failed"
+    classification: "[Şifre Denemesi]"
+
+  - name: "Unauthorized Access"
+    keywords:
+      - "permission denied"
+      - "access denied"
+      - "not authorized"
+      - "forbidden"
+      - "unauthorized user"
+    classification: "[Yetkisiz Erişim]"
+
+
+  - name: "Critical System Error"
+    keywords:
+      - "critical error"
+      - "fatal error"
+      - "system error"
+      - "kernel panic"
+      - "panic"
+      - "segmentation fault"
+    classification: "[KRİTİK HATA]"
+
+
+  - name: "Database Connection Failed"
+    keywords:
+      - "database connection failed"
+      - "db connection error"
+      - "connection refused"
+      - "database timeout"
+      - "sql error"
+      - "unable to connect"
+    classification: "[Veritabanı Hatası]"
+
+  - name: "Service Failure"
+    keywords:
+      - "service failed"
+      - "service stopped"
+      - "service error"
+      - "daemon died"
+      - "service unavailable"
+      - "service crashed"
+    classification: "[Hizmet Hatası]"
+
+  - name: "Network Issues"
+    keywords:
+      - "network error"
+      - "connection timeout"
+      - "network unreachable"
+      - "lost connection"
+      - "timeout"
+      - "connection reset"
+    classification: "[Ağ Sorunu]"
+
+  - name: "Memory/Resource Warning"
+    keywords:
+      - "high memory usage"
+      - "out of memory"
+      - "memory error"
+      - "insufficient memory"
+      - "disk full"
+      - "no space left"
+    classification: "[Kaynak Uyarısı]"
+
+  - name: "Successful Login"
+    keywords:
+      - "authentication successful"
+      - "login successful"
+      - "password accepted"
+      - "user authenticated"
+      - "accepted password"
+    classification: "[ Başarılı Giriş]"
+
+  - name: "Security Alert"
+    keywords:
+      - "suspicious activity"
+      - "security alert"
+      - "intrusion attempt"
+      - "brute force"
+      - "ddos attack"
+      - "malware detected"
+    classification: "[ Güvenlik Uyarısı]"
+
+  - name: "System Startup/Shutdown"
+    keywords:
+      - "system startup"
+      - "system shutdown"
+      - "kernel boot"
+      - "booted"
+      - "reboot"
+      - "shutdown initiated"
+    classification: "[Sistem Başla/Durdur]"
+
+  - name: "File System Error"
+    keywords:
+      - "filesystem error"
+      - "filesystem full"
+      - "inode full"
+      - "read error"
+      - "write error"
+      - "corrupted"
+    classification: "[Dosya Sistemi Hatası]"
+
+
+  - name: "Configuration Error"
+    keywords:
+      - "configuration error"
+      - "config failed"
+      - "invalid configuration"
+      - "syntax error"
+      - "parsing error"
+    classification: "[Yapılandırma Hatası]"
+
+    

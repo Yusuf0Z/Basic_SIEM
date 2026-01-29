@@ -1,0 +1,13 @@
+services:
+  log_analyzer:
+    build: .
+    container_name: log_analyzer_container
+    stdin_open: true
+    tty: true
+    volumes:
+      - .:/app
+      - /var/log:/host/var/log:ro
+    environment:
+      - TZ=Europe/Istanbul
+    restart: unless-stopped
+    user: "0:0"

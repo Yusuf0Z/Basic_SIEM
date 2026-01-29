@@ -1,0 +1,10 @@
+Jan 29 12:00:01 server sshd[1234]: Failed password for invalid user admin from 192.168.1.100 port 22 ssh2
+Jan 29 12:00:05 server kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:00:00:00:00:00 SRC=10.0.0.1 DST=10.0.0.2 LEN=40
+Jan 29 12:00:10 server sshd[1235]: Accepted password for user1 from 192.168.1.50 port 22 ssh2
+Jan 29 12:00:15 server systemd[1]: Started Apache HTTP Server.
+Jan 29 12:00:20 server mysql[5678]: Database connection failed - timeout after 30s
+Jan 29 12:00:25 server sshd[1236]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.200
+Jan 29 12:00:30 server kernel: Out of memory: Kill process 9999 (nginx) score 500
+Jan 29 12:00:35 server sshd[1237]: Invalid user root from 10.10.10.10 port 45678
+Jan 29 12:00:40 server sudo[2222]: user1 : TTY=pts/0 ; PWD=/home/user1 ; USER=root ; COMMAND=/bin/bash
+Jan 29 12:00:45 server kernel: critical error in module xyz
